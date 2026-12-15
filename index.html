@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pro-Vision Painting | Free Estimates, Fully Insured</title>
+<meta name="claude:search" content="Landing page for Pro-Vision Painting, a painting contractor. Visitors read about interior and exterior painting and staining, deck cleaning and waterproofing, gutter cleaning and pressure washing, see the company's values as paint swatch cards, and request a free estimate. Styled like paint chip cards in deep blue and tape yellow.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+:root{--ink:#17263A;--bg:#F5F6F4;--surface:#FFFFFF;--tape:#F2C230;--tape-ink:#17263A;--slate:#4A5A6B;--line:#D9DEE2;--sage:#DCE6DF;--sky:#D8E4F0;--clay:#F0DDD3;
+--display:"Bricolage Grotesque","Arial Narrow",Arial,sans-serif;--body:"Source Serif 4",Georgia,serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--ink:#EEF1F4;--bg:#0F1824;--surface:#17263A;--tape-ink:#17263A;--slate:#A9B6C3;--line:#2C3E55;--sage:#1E3430;--sky:#1D3350;--clay:#3A2A25}}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#EEF1F4;--bg:#0F1824;--surface:#17263A;--tape-ink:#17263A;--slate:#A9B6C3;--line:#2C3E55;--sage:#1E3430;--sky:#1D3350;--clay:#3A2A25}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.125rem/1.65 var(--body)}
+h1,h2,h3{font-family:var(--display);line-height:1.08;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,7vw,4.6rem);font-weight:800}
+h2{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800}
+h3{font-size:1.3rem;font-weight:500}
+p{margin:0 0 1em;max-width:60ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--tape);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+section{padding:4.5rem 0}
+header{border-bottom:1px solid var(--line);background:var(--bg)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1rem;padding-bottom:1rem}
+.logo{font:800 1.3rem var(--display);text-decoration:none;display:flex;align-items:center;gap:.6rem}
+.logo i{width:1.1rem;height:1.5rem;background:var(--tape);border-radius:2px;display:block;box-shadow:.45rem .3rem 0 var(--ink)}
+nav{display:flex;gap:1.4rem;align-items:center;font:500 1rem var(--display)}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--tape);color:var(--tape-ink);font:800 1.05rem var(--display);padding:.9rem 1.6rem;border-radius:4px;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{filter:brightness(.95)}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn.tel{background:var(--ink);color:var(--bg);white-space:nowrap}
+.bignum{display:block;font:800 clamp(2.2rem,7vw,3.4rem)/1.1 var(--display);text-decoration:none;margin:.2rem 0 1rem;border-bottom:6px solid var(--tape);width:fit-content}
+.hero{padding:4rem 0 3.5rem}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.lede{font-size:1.25rem;color:var(--slate)}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.chips{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.chip b{display:block;height:4.2rem}
+.chip span{display:block;padding:.55rem .75rem;font:500 .95rem/1.25 var(--display)}
+.chip:nth-child(1) b{background:var(--tape)}.chip:nth-child(2) b{background:#2F5D8C}.chip:nth-child(3) b{background:#8FA79A}.chip:nth-child(4) b{background:#C8553D}
+.band{background:var(--ink);color:var(--bg)}
+.band ul{list-style:none;margin:0;padding:1.1rem 0;display:flex;flex-wrap:wrap;gap:.6rem 2.2rem;justify-content:center;font:500 1.05rem var(--display)}
+.band li::before{content:"\2713";color:var(--tape);margin-right:.5rem;font-weight:800}
+.services .cards,.values{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:1.5rem}
+.card p{margin:0;color:var(--slate);font-size:1.02rem}
+.val{border-radius:4px;padding:1.5rem 1.5rem 1.7rem;border-left:8px solid var(--ink)}
+.val:nth-child(3n+1){background:var(--sky)}.val:nth-child(3n+2){background:var(--sage)}.val:nth-child(3n){background:var(--clay)}
+.val p{margin:0;font-size:1.02rem}
+.steps{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;border-top:4px solid var(--tape);padding-top:1rem}
+.steps li::before{content:"Step " counter(s);font:500 .95rem var(--display);color:var(--slate);display:block}
+.quote{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.quote blockquote{margin:0;font-size:clamp(1.35rem,3vw,1.9rem);line-height:1.4;max-width:30em}
+.contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+form{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:1.5rem;display:grid;gap:1rem}
+label{font:500 .95rem var(--display);display:grid;gap:.3rem}
+input,select,textarea{font:inherit;font-size:1rem;padding:.7rem;border:1px solid var(--slate);border-radius:4px;background:var(--bg);color:var(--ink);width:100%}
+#ok{display:none;font:500 1rem var(--display);background:var(--sage);padding:.8rem 1rem;border-radius:4px}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--slate);font-size:1rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between}
+@media (max-width:820px){.hero .grid,.contact .grid{grid-template-columns:1fr}nav a:not(.btn){display:none}.est{display:none}section{padding:3.2rem 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="logo" href="#top"><i></i>Pro-Vision Painting</a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#why">Why us</a><a href="#process">Process</a><a class="btn tel" href="tel:+15855199073" aria-label="Call Pro-Vision Painting at (585) 519-9073">Call (585) 519-9073</a><a class="btn est" href="#estimate">Free estimate</a></nav>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap grid">
+<div>
+<h1>Quality painting at a reasonable price.</h1>
+<p class="lede">Pro-Vision Painting delivers dependable, reliable painting, staining, deck care, gutter cleaning and pressure washing, backed by integrity and a crew that is kind and courteous in your home.</p>
+<div class="cta"><a class="btn" href="#estimate">Get your free estimate</a><a class="btn tel" href="tel:+15855199073">Call (585) 519-9073</a></div>
+</div>
+<div class="chips" aria-hidden="true">
+<div class="chip"><b></b><span>Quality Service</span></div>
+<div class="chip"><b></b><span>Reasonable Price</span></div>
+<div class="chip"><b></b><span>Dependable</span></div>
+<div class="chip"><b></b><span>Free Estimates</span></div>
+</div>
+</div>
+</section>
+
+<div class="band"><div class="wrap"><ul><li>Free estimates</li><li>Fully insured</li><li>Reasonable prices</li><li>Dependable crews</li></ul></div></div>
+
+<section id="services" class="services">
+<div class="wrap">
+<h2>Painting and exterior care, handled by one crew</h2>
+<div class="cards">
+<div class="card"><h3>Interior painting and staining</h3><p>Walls, ceilings, trim, doors and woodwork, finished cleanly with your furniture protected.</p></div>
+<div class="card"><h3>Exterior painting and staining</h3><p>Siding, trim, doors and fences prepped and coated to hold up to the weather.</p></div>
+<div class="card"><h3>Deck cleaning and waterproofing</h3><p>We clean away dirt and mildew, then seal the wood to keep water out and extend its life.</p></div>
+<div class="card"><h3>Gutter cleaning</h3><p>Leaves and debris cleared so water drains away from your roof, siding and foundation.</p></div>
+<div class="card"><h3>Pressure washing</h3><p>Siding, driveways, patios and walkways washed fresh, and a smart first step before painting.</p></div>
+</div>
+</div>
+</section>
+
+<section id="why" style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<div class="wrap">
+<h2>What you can count on</h2>
+<div class="values">
+<div class="val"><h3>Quality Service</h3><p>Careful prep and clean lines, because the finish is only as good as the work under it.</p></div>
+<div class="val"><h3>Reasonable Price</h3><p>Clear, itemized quotes with no surprise charges when the job is done.</p></div>
+<div class="val"><h3>Dependable</h3><p>We show up when we say we will and finish when we promised.</p></div>
+<div class="val"><h3>Reliable</h3><p>The same trusted crew from the first coat to the final walkthrough.</p></div>
+<div class="val"><h3>Fully insured</h3><p>Your home and our crew are protected, so you can relax.</p></div>
+<div class="val"><h3>Integrity</h3><p>Honest advice, honest pricing, and work we are proud to put our name on.</p></div>
+<div class="val"><h3>Kind and Courteous</h3><p>Respectful of your home, your schedule and your questions.</p></div>
+<div class="val"><h3>Free Estimates</h3><p>No cost and no pressure. Tell us about your project and we will come to you.</p></div>
+</div>
+</div>
+</section>
+
+<section id="process">
+<div class="wrap">
+<h2>How a project works</h2>
+<ol class="steps">
+<li><h3>Free estimate</h3><p>We visit, measure and talk through colors and scope.</p></li>
+<li><h3>Prep</h3><p>Furniture covered, surfaces repaired, sanded and primed.</p></li>
+<li><h3>Paint</h3><p>Two coats, clean edges, and a tidy site at the end of each day.</p></li>
+<li><h3>Walkthrough</h3><p>We inspect together and touch up until you are happy.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="quote">
+<div class="wrap">
+<blockquote>&ldquo;Replace this with a real customer review. A short, specific quote about the crew&rsquo;s honesty and care works best.&rdquo;</blockquote>
+<p style="margin-top:1rem;color:var(--slate)">Customer name, town</p>
+</div>
+</section>
+
+<section id="estimate" class="contact">
+<div class="wrap grid">
+<div>
+<h2>Request your free estimate</h2>
+<p>Tell us about your project and we will reply promptly. Estimates are always free, and we are fully insured.</p>
+<a class="bignum" href="tel:+15855199073">(585) 519-9073</a>
+<p><strong>Email:</strong> <a href="mailto:info@pro-visionpainting.example">info@pro-visionpainting.example</a></p>
+</div>
+<form id="f">
+<label>Name<input name="n" autocomplete="name" required></label>
+<label>Phone or email<input name="c" autocomplete="email" required></label>
+<label>Project type<select name="t"><option>Interior painting and staining</option><option>Exterior painting and staining</option><option>Deck cleaning and waterproofing</option><option>Gutter cleaning</option><option>Pressure washing</option><option>More than one service</option></select></label>
+<label>Tell us about it<textarea name="m" rows="4"></textarea></label>
+<button class="btn" type="submit">Send request</button>
+<div id="ok" role="status">Thank you. We will be in touch soon about your free estimate.</div>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap"><span>&copy; Pro-Vision Painting. Fully insured.</span><span>Quality Service &middot; Reasonable Price &middot; Integrity</span></div>
+</footer>
+<script>
+document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();document.getElementById("ok").style.display="block";});
+</script>
+</body>
+</html>
